@@ -13,17 +13,17 @@ daftar_crew = [
     },
     {
         "nama": "Aisyah",
-        "peran": "Editing",
+        "peran": "Developer",
         "instagram": "@qnt.syah"
     },
     {
         "nama": "Radisti",
-        "peran": "Editing",
+        "peran": "Developer",
         "instagram": "@radistti"
     },
     {
         "nama": "Haikal",
-        "peran": "Editing",
+        "peran": "IT Support",
         "instagram": "@hhaikalll._"
     },
 ]
