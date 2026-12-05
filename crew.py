@@ -1,6 +1,6 @@
 import streamlit as st
 
-st.title("Crew Pengelola AutoPass Ticketing Consert")
+st.title("Daftar Crew AutoPass Ticketing Consert")
 st.write("Daftar pengurus di balik website Autopass Ticketing Consert.")
 st.divider()
 
