@@ -34,6 +34,6 @@ cols = st.columns(2)
 for index, crew in enumerate(daftar_crew):
     with cols[index % 2]:
         with st.container(border=True):
-            st.subheader(f"👤 {crew['nama']}")
+            st.subheader(f"{crew['nama']}")
             st.caption(f"**Role:** {crew['peran']}")
-            st.markdown(f"📱 Instagram: `{crew['instagram']}`")
+            st.markdown(f"Instagram: `{crew['instagram']}`")
